@@ -1,3 +1,15 @@
+# Introduction: self-represented against manufactured waiver
+
+> **This section is commentary.** It is published as speech under the First Amendment to the United States Constitution and article I, section 2 of the California Constitution. It is not a court filing. It is not service of any paper on any party. It does not restart any Code of Civil Procedure section 128.7 period. Formal positions remain those stated in papers already on file.
+
+This archive opens with what the litigation feels like from inside it. A self-represented injured person faces an insurer-backed defense that truncates chronology, drops adjoining qualifications, and reassigns objections into "waiver," then carries that construction from the Court of Appeal into the California Supreme Court. Either that is hubris, or it is a bet that a self-represented litigant will not catch the splice. Former counsel once put the posture in one sentence: "this is just business," while pressing a settlement below the medical bills alone.
+
+On April 23, 2025, the jury asked for Vehicle Code sections 22107 and 21804(a). He objected to the trial judge's failure to instruct the jury before deliberations, which, in his understanding, left jurors needing to seek legal guidance concerning the evidence. His objection to that resulting predicament is not an objection to supplying the instructions, and it is not consent to refusing them. The judge later acknowledged and overruled those objections. (11 RT 12:27-13:7; 11 RT 11:28-12:4.) Objection plus overruling cannot coexist, on the same subject, with a claim that he waived the right he was asserting. The respondent papers still transpose the research colloquy into manufactured consent. Full commentary: [What it is like: self-represented, against manufactured waiver](COMMENTARY/2026-11-23-self-represented-against-manufactured-waiver.md). Record acts with pins: [DEFENSE.FAILURE.md](DEFENSE.FAILURE.md).
+
+Posting this page is not service and does not restart any Code of Civil Procedure section 128.7 period.
+
+---
+
 ## Supreme Court No. S299144
 
 Rosario asks the Supreme Court three questions in the corrected petition. The first is whether an agreement about an original proposed jury response is consent to a materially modified completed response sent to the jury without prior review and an opportunity to object. The second is whether his objection to suspected juror access to uninstructed law, and his mistrial motion, are consent to or inducement of the trial court's separate refusal to provide the statutory instructions the jury requested. The third is whether earlier review of proposed responses satisfies Code of Civil Procedure section 614 when the judge later adds material wording and transmits the completed responses without notice of the revised content before delivery.
@@ -49,7 +61,7 @@ This entire record is of public interest. The reasons are stated in [Public Inte
 **Plaintiff:** Franciscus Dylan Rosario (in pro per)
 **Forums:** San Francisco Superior Court; Contra Costa Superior Court; California Court of Appeal, First Appellate District
 **Cases:** CGC-21-594102 (trial) · A173827 (appeal) · CGC-25-631801 / A177553 (equity, on appeal) · CGC-25-631802 / A177567 (denial-letter fraud, on appeal) · C26-02801 (common-law deceit)
-**Last refresh:** November 21, 2026
+**Last refresh:** November 23, 2026
 
 ## Contra Costa
 
@@ -316,6 +328,7 @@ Calendar: [HEARINGS-CALENDAR.md](HEARINGS-CALENDAR.md). Register pull and postur
 
 | Commentary set | What it is |
 |----------------|------------|
+| [Self-represented against manufactured waiver (November 23, 2026)](COMMENTARY/2026-11-23-self-represented-against-manufactured-waiver.md) | Homepage introduction commentary: chronology truncation, objection-plus-overruling versus manufactured waiver, S299144 hope for a full chronological read. Face-labeled. Not a filing. |
 | [Letter to Commissioner-elect Jane Kim (November 21, 2026)](COMMENTARY/2026-11-21-letter-to-jane-kim.md) | Request that she complete the regulatory review of CDI File No. 8746224 when she takes office. Quotes the Department's December 26, 2024, September 29, 2026, and October 26-27, 2026 writings. Face-labeled. Not a filing. |
 | [Notice charge versus discretion (Reply No. 2)](COMMENTARY/2026-10-18-judicial-discretion-fourteenth-amendment.md) | Section 614 notice charge for the Reply No. 2 enhancement; discretion / correct-answer / no-prejudice answers. Face-labeled. Not a filing. |
 | [Public Interest Notice](COMMENTARY/PUBLIC-INTEREST-NOTICE.md) | Why this entire record is of public interest: Deny letter, Delay MIL declarations, Oppose access bar. Face-labeled commentary only. Not a filing. |

@@ -34,13 +34,13 @@ On September 29, 2026, Mary Chiu, Senior Insurance Compliance Officer, Claims Se
 
 > As it has come to our attention that the matter raised in your complaint is the subject of legal action, we will defer further review until the conclusion of the appeal. Once the appeal is concluded, it is important that you advise us so we may complete our regulatory review of this matter.
 
-The letter is [here](2026-11-21-csb-8746224.pdf).
+The letter is [attached](2026-11-21-csb-8746224.pdf).
 
 ## What the Department wrote
 
 On November 21, 2026, a read-only export of messages from insurance.ca.gov produced 13 messages. The decision writings are these.
 
-On December 26, 2024, William Lim, Associate Insurance Compliance Officer, Claims Services Bureau, wrote on File No. 8623267, regarding CSAA Insurance Exchange. He wrote: "As it has come to our attention that the matter raised in your complaint is the subject of legal action, we will defer further review until the conclusion of litigation." He also wrote: "Please take note that the Department has no authority to provide professional assistance or advice when the matter is subject to legal action." That letter is [here](2026-11-21-csb-8623267.pdf).
+On December 26, 2024, William Lim, Associate Insurance Compliance Officer, Claims Services Bureau, wrote on File No. 8623267, regarding CSAA Insurance Exchange. He wrote: "As it has come to our attention that the matter raised in your complaint is the subject of legal action, we will defer further review until the conclusion of litigation." He also wrote: "Please take note that the Department has no authority to provide professional assistance or advice when the matter is subject to legal action." That letter is [attached](2026-11-21-csb-8623267.pdf).
 
 On September 29, 2026, Mary Chiu wrote the File No. 8746224 letter quoted above.
 
@@ -58,7 +58,7 @@ The same export contains evaluation-form messages for Case Nos. 8623267, 8625712
 
 These are the San Francisco Superior Court cases.
 
-San Francisco Superior Court No. CGC-21-594102 is the underlying personal-injury case, Rosario v. Abdelhalim. Its appeal is Court of Appeal No. A173827. The Court of Appeal filed its opinion on September 10, 2026. That appeal is completed. [Opinion date](../DEFENSE-OFFENSE-CHRONOLOGY.md#096).
+San Francisco Superior Court No. CGC-21-594102 is the underlying personal-injury case, Rosario v. Abdelhalim. Its appeal is Court of Appeal No. A173827. The Court of Appeal filed its opinion on September 10, 2026. That appeal is completed. The opinion is [attached](../01-APPEAL/s299144-supreme-court/04-opinion-filed-2026-09-10.pdf).
 
 The September 29, 2026 letter stated the Department's condition: "we will defer further review until the conclusion of the appeal," and then "complete our regulatory review of this matter." CGC-21-594102, through the completed appeal in A173827, is in the status that letter described.
 
@@ -70,7 +70,7 @@ San Francisco Superior Court No. CGC-25-631802 is Rosario v. CSAA Insurance Exch
 
 San Francisco Superior Court No. CGC-25-631801 is the equity action related to the trial judgment in CGC-21-594102. A strike order was entered August 6, 2026. The appeal is Court of Appeal No. A177553. [CGC-25-631801](../02-CASE-CGC-25-631801/INDEX.md).
 
-The February 25, 2021 letter is [here](../MERITS-EXHIBITS/CSAA_Denial_Letter-Feb-25-2021.pdf). The chronology entry for that letter is [015](../DEFENSE-OFFENSE-CHRONOLOGY.md#015).
+The February 25, 2021 letter is [attached](../MERITS-EXHIBITS/CSAA_Denial_Letter-Feb-25-2021.pdf).
 
 ## The commissioner's administrative sanctions
 
