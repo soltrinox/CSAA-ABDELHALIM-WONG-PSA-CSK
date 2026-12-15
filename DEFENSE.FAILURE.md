@@ -5,7 +5,7 @@
 **Date:** November 17, 2026  
 **Cases:** *Rosario v. Abdelhalim*, Court of Appeal No. A173827; Supreme Court No. S299144
 
-Filed papers (hub): [S299144 supreme-court hub](01-APPEAL/s299144-supreme-court/README.md). Registry diction: [Deny / Delay / Defend / Oppose](COMMENTARY/CONSEQUENCE-REGISTRY.md).
+Filed papers (hub): [S299144 supreme-court hub](01-APPEAL/s299144-supreme-court/README.md). Registry diction: [Deny / Delay / Defend / Oppose](COMMENTARY/CONSEQUENCE-REGISTRY.md). Related Oppose commentary on security, screening, and fee exposure: [Financial leverage against indigent access](COMMENTARY/2026-12-14-financial-leverage-against-indigent-access.md).
 
 ## What the respondent papers did
 
@@ -83,4 +83,4 @@ The corrected petition and the filed overlength reply assign these four acts as 
 
 Homepage commentary visual (not a filing; not a court finding): [REB.ESQ.png](REB.ESQ.png) on [site root](README.md).
 
-[Commentary index](COMMENTARY/README.md) · [S299144 hub](01-APPEAL/s299144-supreme-court/README.md) · [Site root](README.md)
+[Commentary index](COMMENTARY/README.md) · [Financial-leverage commentary](COMMENTARY/2026-12-14-financial-leverage-against-indigent-access.md) · [S299144 hub](01-APPEAL/s299144-supreme-court/README.md) · [C26 defense filings](DEFENSE-FILINGS/C26-02801/README.md) · [Site root](README.md)

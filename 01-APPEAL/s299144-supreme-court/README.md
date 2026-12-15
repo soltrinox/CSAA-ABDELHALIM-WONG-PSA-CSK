@@ -9,6 +9,10 @@
 | Court of Appeal | A173827 (First District, Division Three) |
 | Superior Court | CGC-21-594102 |
 
+## Disposition (November 24, 2026)
+
+The petition for review in S299144 was **denied on November 24, 2026**. ACTIVE-REGISTRY records the case as closed on that denial, confirmed by a December 3, 2026 email from Rebekah A. Morrissey (Gmail `1a23dfabf2d054ed`) retracting a December 3 opposition after Supreme Court notice that the denial closed the case. The denial-order PDF and that email file are not yet mirrored in this hub. This page states the completed disposition only.
+
 ## Clerk disposition (November 16, 2026)
 
 The Supreme Court clerk letter of November 16, 2026 (Jorge E. Navarrete, Clerk; G. Muca, Deputy Clerk) states:

@@ -70,14 +70,26 @@ The personal-injury verdict decided the insured's negligence on the evidence and
 
 The verdict therefore does not adjudicate the investigation or the truth of the denial letter. Later litigation statements are linked here as filed party positions relevant to the allegations of knowledge, adoption, and ratification. They are not pleaded in C26-02801 as separate liability-producing acts.
 
+## Later accepted filings (November to December 2026)
+
+| Paper | Acceptance proof | Hub |
+| --- | --- | --- |
+| LASD POS-010 (personal service November 12, 2026) | Odyssey Envelope `25952790`, accepted November 19, 2026 | [2026-11-19-pos-010](2026-11-19-pos-010/README.md) |
+| First Amended Verified Complaint with Exhibits A to D | Odyssey Envelope `25984544`, accepted November 23, 2026 | [2026-11-23-fac-exhibits-a-d](2026-11-23-fac-exhibits-a-d/README.md) |
+| Plaintiff CM-110 with Attachment | Odyssey Envelope `26076935`, accepted December 2, 2026 | [2026-12-02-plaintiff-cm-110](2026-12-02-plaintiff-cm-110/README.md) |
+
+Defense papers e-served December 2, 2026 (CSAA CM-110, O'Connell declaration, RFJN Exhibits A to F, and a received draft Consent to Electronic Service): [DEFENSE-FILINGS/C26-02801](../DEFENSE-FILINGS/C26-02801/README.md).
+
 ## Record links
 
 **Filed complaint and sent commentary**
 
 - [Verified Complaint for Common-Law Fraudulent Misrepresentation, C26-02801](VERIFIED-COMPLAINT-C26-02801.pdf).
+- [First Amended Verified Complaint with Exhibits A to D (accepted November 23, 2026)](2026-11-23-fac-exhibits-a-d/README.md).
 - [Sent September 22, 2026, 8:23 p.m. personal dialogue stating this formulation](../correspondence/personal-dialogue/2026-09-22-contra-costa-moradi-shalal.md).
 - [Homepage banner argument](../README.md#banner-argument-c26-02801-and-the-core-wrong).
 - [September 22, 2026 merits crosswalk](../MERITS-2026-09-22.md) (excerpt declarations D-01 to J-03 to pins E-01 to E-15).
+- Face-labeled commentary on financial leverage: [2026-12-14-financial-leverage-against-indigent-access.md](../COMMENTARY/2026-12-14-financial-leverage-against-indigent-access.md).
 
 **The 2021 representation and the claim-file materials**
 

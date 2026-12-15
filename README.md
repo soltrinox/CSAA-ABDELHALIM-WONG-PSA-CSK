@@ -61,7 +61,20 @@ This entire record is of public interest. The reasons are stated in [Public Inte
 **Plaintiff:** Franciscus Dylan Rosario (in pro per)
 **Forums:** San Francisco Superior Court; Contra Costa Superior Court; California Court of Appeal, First Appellate District
 **Cases:** CGC-21-594102 (trial) · A173827 (appeal) · CGC-25-631801 / A177553 (equity, on appeal) · CGC-25-631802 / A177567 (denial-letter fraud, on appeal) · C26-02801 (common-law deceit)
-**Last refresh:** November 23, 2026
+**Last refresh:** December 14, 2026
+
+### Completed events mirrored December 14, 2026
+
+| Event | Proof | Public hub |
+| --- | --- | --- |
+| S299144 petition for review denied | November 24, 2026 disposition (denial-order PDF not yet mirrored) | [S299144 hub](01-APPEAL/s299144-supreme-court/README.md) |
+| CGC-25-631802 fee minutes | October 19, 2026 official minutes ($20,875.62) | [fee minutes](03-CASE-CGC-25-631802/court-orders/2026-10-19-anti-slapp-fee-minutes/README.md) |
+| CGC-25-631802 391(b)(3) and VL-100 orders | November 6, 2026 DocIDs `10523248` and `10523284` | [391(b)(3)](03-CASE-CGC-25-631802/court-orders/2026-11-06-vexatious-391-b3/README.md) · [VL-100](03-CASE-CGC-25-631802/court-orders/2026-11-06-vl-100-prefiling/README.md) |
+| C26-02801 POS-010 accepted | Odyssey Envelope `25952790` (November 19, 2026) | [POS-010 hub](04-CASE-C26-02801/2026-11-19-pos-010/README.md) |
+| C26-02801 FAC accepted | Odyssey Envelope `25984544` (November 23, 2026) | [FAC hub](04-CASE-C26-02801/2026-11-23-fac-exhibits-a-d/README.md) |
+| C26-02801 plaintiff CM-110 accepted | Odyssey Envelope `26076935` (December 2, 2026) | [plaintiff CM-110](04-CASE-C26-02801/2026-12-02-plaintiff-cm-110/README.md) |
+| CSAA C26 CM-110 set served | December 2, 2026 Porter Scott e-service | [C26 defense filings](DEFENSE-FILINGS/C26-02801/README.md) |
+| Financial-leverage commentary | December 14, 2026 face-labeled commentary | [commentary](COMMENTARY/2026-12-14-financial-leverage-against-indigent-access.md) |
 
 ## Contra Costa
 
@@ -73,7 +86,7 @@ This entire record is of public interest. The reasons are stated in [Public Inte
 
 *[Moradi-Shalal v. Fireman's Fund Insurance Companies](04-CASE-C26-02801/INDEX.md#the-preservation-clause)* (1988) 46 Cal.3d 287, 304-305 expressly preserves appropriate traditional common-law actions against insurers, including fraud, while barring an implied private cause of action under section 790.03.
 
-**[Read the full legal argument and supporting record links.](04-CASE-C26-02801/INDEX.md)** The sent September 22, 2026 email is [here](correspondence/personal-dialogue/2026-09-22-contra-costa-moradi-shalal.md). The filed complaint PDF is [here](04-CASE-C26-02801/VERIFIED-COMPLAINT-C26-02801.pdf).
+**[Read the full legal argument and supporting record links.](04-CASE-C26-02801/INDEX.md)** The sent September 22, 2026 email is [here](correspondence/personal-dialogue/2026-09-22-contra-costa-moradi-shalal.md). The filed complaint PDF is [here](04-CASE-C26-02801/VERIFIED-COMPLAINT-C26-02801.pdf). Accepted later papers: [POS-010](04-CASE-C26-02801/2026-11-19-pos-010/README.md), [FAC](04-CASE-C26-02801/2026-11-23-fac-exhibits-a-d/README.md), [plaintiff CM-110](04-CASE-C26-02801/2026-12-02-plaintiff-cm-110/README.md). Served defense set: [DEFENSE-FILINGS/C26-02801](DEFENSE-FILINGS/C26-02801/README.md).
 
 ---
 
@@ -311,7 +324,7 @@ Expanded, with pleading-paragraph citations: [DEFENSE-FATAL-FLAWS.md](DEFENSE-FA
 | A173827 | Fully briefed August 20, 2026 | Argument not set |
 | CGC-25-631801 | Struck August 6; on appeal. APP-003 DocID `10403685`. Sept 8 fees off calendar. | Oct 21, 2026, 10:30 a.m., Dept. 610 (CMC) |
 | CGC-25-631802 | Struck July 1; on appeal. APP-003 DocID `10403681`. Aug 26 order DocID `10397483`. | Oct 6, 2026, 9:00 a.m., Dept. 302 (391 continued, seq 354); Oct 21 CMC |
-| C26-02801 | Verified complaint filed in Contra Costa Superior Court | |
+| C26-02801 | Verified complaint filed; POS-010 accepted Nov 19 (Env `25952790`); FAC accepted Nov 23 (Env `25984544`); plaintiff CM-110 accepted Dec 2 (Env `26076935`); CSAA CM-110 set served Dec 2 | See [C26 index](04-CASE-C26-02801/INDEX.md) |
 | Both 2025 cases | Case management statements filed August 14 | Oct 21, 2026, 10:30 a.m., Dept. 610 |
 
 APP-003 (no reporter's transcript) is on each superior-court file: 801 Tx `80503647`; 802 Tx `80503745`.
@@ -328,6 +341,7 @@ Calendar: [HEARINGS-CALENDAR.md](HEARINGS-CALENDAR.md). Register pull and postur
 
 | Commentary set | What it is |
 |----------------|------------|
+| [Financial leverage against indigent access (December 14, 2026)](COMMENTARY/2026-12-14-financial-leverage-against-indigent-access.md) | Actor / Act / Object / Conclusion / Inference / Consequence commentary on security, screening, and fee exposure. Pins to filed and served papers. Face-labeled. Not a filing. |
 | [Self-represented against manufactured waiver (November 23, 2026)](COMMENTARY/2026-11-23-self-represented-against-manufactured-waiver.md) | Homepage introduction commentary: chronology truncation, objection-plus-overruling versus manufactured waiver, S299144 hope for a full chronological read. Face-labeled. Not a filing. |
 | [Letter to Commissioner-elect Jane Kim (November 21, 2026)](COMMENTARY/2026-11-21-letter-to-jane-kim.md) | Request that she complete the regulatory review of CDI File No. 8746224 when she takes office. Quotes the Department's December 26, 2024, September 29, 2026, and October 26-27, 2026 writings. Face-labeled. Not a filing. |
 | [Notice charge versus discretion (Reply No. 2)](COMMENTARY/2026-10-18-judicial-discretion-fourteenth-amendment.md) | Section 614 notice charge for the Reply No. 2 enhancement; discretion / correct-answer / no-prejudice answers. Face-labeled. Not a filing. |
@@ -382,7 +396,9 @@ Overview and reading rules: [correspondence/full-archive/README.md](corresponden
 | Audience | Entry point | What it gives you |
 |----------|-------------|-------------------|
 | Anyone who has ever been denied | [WHAT-HAPPENS-TO-A-PERSON.md](WHAT-HAPPENS-TO-A-PERSON.md) | The human shape of a claim denial, told with no names and no case numbers |
-| Contra Costa common-law deceit | [C26-02801 core-wrong page](04-CASE-C26-02801/INDEX.md) | Filed complaint, *Moradi-Shalal* preservation clause, and supporting record links |
+| Contra Costa common-law deceit | [C26-02801 core-wrong page](04-CASE-C26-02801/INDEX.md) | Filed complaint, accepted POS / FAC / CM-110, *Moradi-Shalal* preservation clause, and supporting record links |
+| C26 defense papers as served | [DEFENSE-FILINGS/C26-02801](DEFENSE-FILINGS/C26-02801/README.md) | December 2, 2026 CSAA CM-110, O'Connell declaration, RFJN Exhibits A to F, draft consent as received |
+| Financial-leverage commentary | [2026-12-14 commentary](COMMENTARY/2026-12-14-financial-leverage-against-indigent-access.md) | Face-labeled; pins to filed and served access and fee papers |
 | Speech and petition rights | [this page](#speech-petition-and-why-this-archive-is-public) · [reservation of rights](correspondence/banners/reservation-of-rights.md) · [personal dialogue](correspondence/banners/personal-dialogue.md) | First Amendment; California Constitution article I, sections 2, 3, 7, and 16 |
 | Public interest | [Public Interest Notice](COMMENTARY/PUBLIC-INTEREST-NOTICE.md) | Why the whole record is of public interest; commentary, not a filing |
 | Consequences of choices already on file | [Consequence registry](COMMENTARY/CONSEQUENCE-REGISTRY.md) | Conclusion, inference, and consequence for the denial, the privilege claim, and the jury-question prohibition |

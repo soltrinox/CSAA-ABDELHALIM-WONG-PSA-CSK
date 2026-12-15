@@ -40,7 +40,11 @@ On July 27, 2026, the plaintiff served a Code of Civil Procedure section 128.7 s
 
 The September 22, 2026 sent commentary states the distinction already made in that letter and on this site: speech is not litigation, and publishing commentary about a public court record does not become the filing of a lawsuit. [Personal dialogue, September 22, 2026, 4:32 p.m.](../correspondence/personal-dialogue/2026-09-22-first-amendment-public-records.md). Each plaintiff writing the defense lodged as a vexatious ground is listed, with links to the published pages, in the [vexatious exhibit commentary ledger](VEXATIOUS-EXHIBIT-LEDGER.md).
 
-## 5. Speech and petition are different rights
+## 5. Oppose: financial leverage after the access papers
+
+**Actor.** CSAA Insurance Exchange. **Act.** After the July 21, 2026 section 391 motion and the August 19, 2026 fee demands, the October 19, 2026 minutes awarded $20,875.62 in fees and costs in CGC-25-631802, the November 6, 2026 orders entered a section 391(b)(3) designation and a VL-100 prefiling order, and the December 2, 2026 CSAA CM-110 set carried those orders into C26-02801. **Object.** Fee-waived court access. Face-labeled commentary: [Financial leverage against indigent court access](2026-12-14-financial-leverage-against-indigent-access.md). Registry: [Oppose (financial leverage)](CONSEQUENCE-REGISTRY.md#financial-leverage).
+
+## 6. Speech and petition are different rights
 
 The First Amendment protects speech and the right to petition. Article I, section 2 of the California Constitution protects speech. Article I, sections 3 and 16 protect petition and jury trial. Article I, section 7 and the Fourteenth Amendment protect due process, including access to the courts. Those rights are stated on the homepage and in the July 27, 2026 letter. This page is speech. The complaints, oppositions, and notices of appeal are the petitions.
 
@@ -55,6 +59,10 @@ The First Amendment protects speech and the right to petition. Article I, sectio
 | [CGC-25-631801 index](../02-CASE-CGC-25-631801/INDEX.md) | Equity papers as indexed | Filed in CGC-25-631801 |
 | [C26-02801 verified complaint](../04-CASE-C26-02801/VERIFIED-COMPLAINT-C26-02801.pdf) | On file | Filed |
 | [CCP 391 motion and opposition](../03-CASE-CGC-25-631802/vexatious-opposition-aug26-2026/README.md) | July 21-22, 2026 | Filed (defense Tx `80094857`; opposition Tx `80094866` and `80105728`) |
+| [October 19, 2026 fee minutes](../03-CASE-CGC-25-631802/court-orders/2026-10-19-anti-slapp-fee-minutes/README.md) | October 19, 2026 | Official court minutes |
+| [November 6, 2026 391(b)(3) and VL-100 orders](../03-CASE-CGC-25-631802/court-orders/2026-11-06-vexatious-391-b3/README.md) | November 6, 2026 | Filed (DocIDs `10523248`, `10523284`) |
+| [December 2, 2026 CSAA CM-110 set](../DEFENSE-FILINGS/C26-02801/README.md) | December 2, 2026 | Served |
+| [Financial-leverage commentary](2026-12-14-financial-leverage-against-indigent-access.md) | December 14, 2026 | Commentary; not a filing |
 | [CCP 128.7 safe-harbor letter](../correspondence/safe-harbor-1287/2026-07-27-1287-vexatious-802.md) | July 27, 2026 | Served |
 | [Public-records commentary](../correspondence/personal-dialogue/2026-09-22-first-amendment-public-records.md) | September 22, 2026, 4:32 p.m. | Sent; personal dialogue, not a filing |
 

@@ -2,7 +2,7 @@
 
 > **This page is commentary.** It is published as speech under the First Amendment to the United States Constitution and article I, section 2 of the California Constitution. It is not a court filing. It is not service of any paper on any party. It does not restart any Code of Civil Procedure section 128.7 period. Formal positions remain those stated in papers already on file. Publishing this page is speech, not a petition.
 
-**Published:** September 23, 2026. Blunt diction pass: November 17, 2026.
+**Published:** September 23, 2026. Blunt diction pass: November 17, 2026. Financial-leverage Oppose block: December 14, 2026.
 
 This page names what a filed or served paper already did: the **actor**, the **act**, and the **object**. Each block keeps three lines.
 
@@ -95,6 +95,25 @@ These four words name choices the defense has already made in filed papers. They
 | Delay | January 17, 2025 declarations: 911 materials of unknown origin and not produced. February 18, 2025: "news to me." April 16, 2025, after the exclusion rulings: "They were provided by Dolan." Object: what the jury heard on that narrowed record. | Rulings obtained on an unknown-origin representation shaped what the jury heard before the concession. | Independent equity action in CGC-25-631801 for extrinsic fraud. The 9 to 3 verdict is the verdict returned on that narrowed record. |
 | Defend | April 9, 2026 anti-SLAPP and litigation-privilege papers treat the 2021 denial as anticipation of litigation. Object: immunity so merits never run. | Adversarial purpose during the claim window. | Purpose admission under section 2695.7(d); privilege overclaim; section 425.17(c); immediate appeals from the July 1 and August 6, 2026 strike orders. See [DELAY-IMMUNITY-GAMBIT-801-802.md](../DELAY-IMMUNITY-GAMBIT-801-802.md). |
 | Oppose | Respondent's brief treats the jury-question sequence as waiver. The July 21, 2026 section 391 motion sought an access bar and fees on strike orders now on appeal. Object: access and the instructional claim. | A section 614 prohibition is recast as the plaintiff's relinquishment, and suits about the empty file are recast as vexatious litigation. | Reply: the prohibition preceded the colloquy. August 26, 2026 Department 302 face ruling on the access motion: "Off calendar. Case stayed." [VEXATIOUS-EXHIBIT-LEDGER.md](VEXATIOUS-EXHIBIT-LEDGER.md). |
+| Oppose (financial leverage) | July 21 section 391 papers, August 19 fee demands, October 19 fee minutes ($20,875.62), November 6 VL-100 / 391(b)(3) orders, and December 2 CSAA CM-110 deployment into C26-02801. Object: fee-waived court access. | Security, screening, and fee exposure operate as financial leverage against a fee-waived self-represented plaintiff. | Completed court and served acts remain on the public record. Rosario's characterization of the tactic as despicable and unethical is commentary, not a court finding. [2026-12-14-financial-leverage-against-indigent-access.md](2026-12-14-financial-leverage-against-indigent-access.md). |
+
+<a id="financial-leverage"></a>
+
+## 5. Oppose: financial leverage against fee-waived access
+
+**Actor.** CSAA Insurance Exchange, through filed and served papers and retained counsel.
+
+**Act.** The July 21, 2026 section 391 motion sought security and statewide prefiling approval. The August 19, 2026 fee motions demanded $41,146.91 and $39,392.12. The October 19, 2026 minutes awarded $18,522.00 fees and $2,353.62 costs in CGC-25-631802. The November 6, 2026 orders entered a section 391(b)(3) designation and a VL-100 prefiling order. The December 2, 2026 CSAA CM-110 and RFJN carried those San Francisco orders into C26-02801.
+
+**Object.** Continued adjudication by a fee-waived self-represented plaintiff, conditioned through security, screening, and fee exposure.
+
+**Conclusion.** The filed and served papers use security, prefiling screening, and fee exposure as financial leverage against a fee-waived self-represented plaintiff.
+
+**Inference.** The disparity between institutional fee demand and fee-waived status is the pressure mechanism those papers place before the courts.
+
+**Consequence.** The completed orders, minutes, and served Contra Costa papers remain part of the public record. Rosario's words "despicable" and "unethical" remain his commentary about the tactic, not a judicial or disciplinary finding.
+
+Sources: [financial-leverage commentary](2026-12-14-financial-leverage-against-indigent-access.md) · [July 21 to 22 391 hub](../03-CASE-CGC-25-631802/vexatious-opposition-aug26-2026/README.md) · [Oct 19 fee minutes](../03-CASE-CGC-25-631802/court-orders/2026-10-19-anti-slapp-fee-minutes/README.md) · [Nov 6 orders](../03-CASE-CGC-25-631802/court-orders/2026-11-06-vexatious-391-b3/README.md) · [C26 defense set](../DEFENSE-FILINGS/C26-02801/README.md).
 
 ## Where these blocks sit
 
