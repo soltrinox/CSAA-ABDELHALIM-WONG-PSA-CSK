@@ -57,6 +57,6 @@ Civil Code section 3294 uses "despicable" within California's civil punitive-dam
 | Financial pressure was already Rosario's stated characterization. | [November 17 sent commentary](2026-11-17-look-who-rewrote-history.md), describing attorney-fee pursuit as financial pressure and identifying indigence and medical debt. |
 | Section 3294 terminology is civil punitive-damages terminology. | [Defense legal spine](../03-CASE-CGC-25-631802/motion-strike-apr2026/PARSED/DEFENSE-LEGAL-SPINE-631802.md), summarizing the filed motion-to-strike papers. |
 
-This page does not state the $10,898,941,393 comparison. No already-filed or served public paper was verified here as containing that exact comparison. That pin stays deferred until a Response that states it is filed or served.
+This page does not state the $10,898,941,393 comparison. No already-filed or served public paper was verified here as containing that exact comparison. Odyssey reported the Contra Costa plaintiff response as **submitted** only on December 15, 2026 (Envelope `26236733`, Gmail `1a27b35b7c9266ab`), with no acceptance email as of this site's December 15 refresh. That pin stays deferred until a filed or served Response is published on this site.
 
 [Consequence registry](CONSEQUENCE-REGISTRY.md) · [Public Interest Notice](PUBLIC-INTEREST-NOTICE.md) · [Commentary index](README.md) · [Site root](../README.md) · [DEFENSE.FAILURE.md](../DEFENSE.FAILURE.md)

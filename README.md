@@ -61,9 +61,9 @@ This entire record is of public interest. The reasons are stated in [Public Inte
 **Plaintiff:** Franciscus Dylan Rosario (in pro per)
 **Forums:** San Francisco Superior Court; Contra Costa Superior Court; California Court of Appeal, First Appellate District
 **Cases:** CGC-21-594102 (trial) · A173827 (appeal) · CGC-25-631801 / A177553 (equity, on appeal) · CGC-25-631802 / A177567 (denial-letter fraud, on appeal) · C26-02801 (common-law deceit)
-**Last refresh:** December 14, 2026
+**Last refresh:** December 15, 2026
 
-### Completed events mirrored December 14, 2026
+### Completed events mirrored December 15, 2026
 
 | Event | Proof | Public hub |
 | --- | --- | --- |
@@ -75,6 +75,8 @@ This entire record is of public interest. The reasons are stated in [Public Inte
 | C26-02801 plaintiff CM-110 accepted | Odyssey Envelope `26076935` (December 2, 2026) | [plaintiff CM-110](04-CASE-C26-02801/2026-12-02-plaintiff-cm-110/README.md) |
 | CSAA C26 CM-110 set served | December 2, 2026 Porter Scott e-service | [C26 defense filings](DEFENSE-FILINGS/C26-02801/README.md) |
 | Financial-leverage commentary | December 14, 2026 face-labeled commentary | [commentary](COMMENTARY/2026-12-14-financial-leverage-against-indigent-access.md) |
+| CGC-25-631802 combined appeal served | December 15, 2026 service Gmail `1a27b4653e444040`; FsX Tx `81644432` | [appeal hub](03-CASE-CGC-25-631802/2026-12-15-combined-appeal-noa/README.md) |
+| VL-100 cross-forum leverage commentary | December 15, 2026 face-labeled commentary | [commentary](COMMENTARY/2026-12-15-vl100-into-contra-costa-access-leverage.md) |
 
 ## Contra Costa
 
