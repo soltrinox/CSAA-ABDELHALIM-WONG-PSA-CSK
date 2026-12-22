@@ -1,0 +1,82 @@
+Byte-identical copies of the seven lodging-notice natives (same SHA-256):
+
+157ee5924ddb969259fd594bd22249fddbd62cd7fcf340fc386a41d08f65d2cf  01-LODGING-NOTICE-NATIVES/ABDELHALIM-911.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/1 of 2/2080 020421 (r)/1455-1456 DT27.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/hosted-911-audio/ABDELHALIM-911.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1455-1456-DT27-Abdelhalim-911-Call.wav
+
+1a2c0e79038af9353bfb4cded42ea89e7c713e9a37fae44ff334b9573941a823  01-LODGING-NOTICE-NATIVES/Final-210079556_Vehicle_Accident_With_Injury-Officer_Martinez_#1602-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/DISCOVERY-SFPD-Body-Cam/Body Cam Footage/evidence.com_evidence_package_1_of_1_created_2021-09-24T16_34_34Z/Final-210079556_Vehicle_Accident_With_Injury-Officer_Martinez_#1602-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfpd-bwc-mp4-links/Final-210079556_Vehicle_Accident_With_Injury-Officer_Martinez_No1602-CLETS_Redactions.mp4
+
+dfb6e1a6901b80bfecf4389f44c222e6591b02e2fc42d076ed72014f42d9f35b  01-LODGING-NOTICE-NATIVES/Final-210079556_Vehicle_Collision_With_Injury-Officer_Orengo_#1931-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/DISCOVERY-SFPD-Body-Cam/Body Cam Footage/evidence.com_evidence_package_1_of_1_created_2021-09-24T16_34_34Z/Final-210079556_Vehicle_Collision_With_Injury-Officer_Orengo_#1931-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfpd-bwc-mp4-links/Final-210079556_Vehicle_Collision_With_Injury-Officer_Orengo_No1931-CLETS_Redactions.mp4
+
+42f1f9192c041f04fc10e6e8da0acb030b0d6e5b2684109d2acd7a05b69390bc  01-LODGING-NOTICE-NATIVES/Final-210079556_Vehicle_Inury_Collision-Officer_DeLeon-Garcia_#1825-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/DISCOVERY-SFPD-Body-Cam/Body Cam Footage/evidence.com_evidence_package_1_of_1_created_2021-09-24T16_34_34Z/Final-210079556_Vehicle_Inury_Collision-Officer_DeLeon-Garcia_#1825-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfpd-bwc-mp4-links/Final-210079556_Vehicle_Inury_Collision-Officer_DeLeon-Garcia_No1825-CLETS_Redactions.mp4
+
+9f4d493e29b558ab646aa6863a993afd41db91b513a974cb027db25a95b74ee5  01-LODGING-NOTICE-NATIVES/Final-210079556_traffic_accident-Officer_Thompson_#970-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/DISCOVERY-SFPD-Body-Cam/Body Cam Footage/evidence.com_evidence_package_1_of_1_created_2021-09-24T16_34_34Z/Final-210079556_traffic_accident-Officer_Thompson_#970-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfpd-bwc-mp4-links/Final-210079556_traffic_accident-Officer_Thompson_No970-CLETS_Redactions.mp4
+
+2b0ef4ad6285df62025ce5e7ad8c70c6ffb144fc5a982dec5858e1a6c074585a  01-LODGING-NOTICE-NATIVES/Final-Case210079556_Vehicle_Collision_With_Injury-Officer_Fernandez_#1118-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/DISCOVERY-SFPD-Body-Cam/Body Cam Footage/evidence.com_evidence_package_1_of_1_created_2021-09-24T16_34_34Z/Final-Case210079556_Vehicle_Collision_With_Injury-Officer_Fernandez_#1118-CLETS_Redactions.mp4
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfpd-bwc-mp4-links/Final-Case210079556_Vehicle_Collision_With_Injury-Officer_Fernandez_No1118-CLETS_Redactions.mp4
+
+8d841c36b6d6e4b19b4017788302371a353358d79f4c1aa44495844d0e3653df  01-LODGING-NOTICE-NATIVES/HIT-RUN-911.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/1 of 2/2080 020421 (r)/1454-1456 DT24.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/hosted-911-audio/HIT-RUN-911.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1454-1456-DT24-Passerby-911-Call.wav
+
+The files under sfpd-bwc-mp4-links use "No" where the lodging-notice filenames use "#". Their bytes are identical. The lodging-notice "#" filenames are the court set and were not renamed.
+
+Other byte-identical groups on the drive (same SHA-256), all within 02-POLICE-AND-911-RECORDS/:
+
+fc67ed5e778e72df6ee1e1e9df67ea2b5eb8bb056a6a0883f03c7500d2f9c5e9  02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/2 of 2/2080 02-04-21/1456-1456 DT12.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1456-1456-DT12.wav
+
+f14977605912a4a2f9e715e3599b5b3f561f2a004ff892084e1b943e81ff724f  02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/2 of 2/2080 02-04-21/1457-1457 DT12.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1457-1457-DT12.wav
+
+4cc12ef04456fb7a9d471a8dd53b7eaae6096fecf35790b4506244107370bdb0  02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/2 of 2/2080 02-04-21/1459-1500 DT16.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1459-1500-DT16.wav
+
+027a0da70223bcd70f9073c41e7c09148628ec6a8739782d09ea3e73ed3044a5  02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/2 of 2/2080 02-04-21/1501-1501 DT16.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1501-1501-DT16.wav
+
+f0160361d0f9c703b8a0d97d1a0bd5b3361bc03ceefb8d705791f1eca9972208  02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/2 of 2/2080 02-04-21/1503-1503 DT16.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1503-1503-DT16.wav
+
+fbe1bbc6991ad83507112343d2e70b89ef4225d432769b104b5e6faca17bccc1  02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/2 of 2/2080 02-04-21/1505-1505 DT16.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1505-1505-DT16.wav
+
+f6c6047e744354db5dc925ceef186639976acb9b8fa7848d00833fe0da677717  02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/2 of 2/2080 02-04-21/1506-1506 DT16.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1506-1506-DT16.wav
+
+f8e4fcba70f418283c96436e67ef638f7dd7214f13b5b50958ce4daf1c2f0909  02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/2 of 2/2080 02-04-21/1509-1509 DT16.wav
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/1509-1509-DT16.wav
+
+6ae7439cfb51c479ca1d35777eacaf2696245ce999efa01fea7b304267f901d7  02-POLICE-AND-911-RECORDS/DISCOVERY-SFDEM/MASTER_otter_ai.txt
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/sfdem-911-and-dispatch-audio/MASTER_otter_ai.txt
+
+d5a650fa117bad79bf89f70ea74bdf4bac52eb3f3cfebca0645ab7da27bd87e7  02-POLICE-AND-911-RECORDS/incident-and-911-corroboration/04-SFFD-EMS-Patient-Care-Record-21015880-2021-02-04-6pp-raw.pdf
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/21-2-4-SFFD-EMS-Patient-Care-Report-21015880.pdf
+
+efb51bb87904c9c4521f7f5f1c78e73db51d36c8bcaf503ce2c8d4e6ce368782  02-POLICE-AND-911-RECORDS/incident-and-911-corroboration/05-SFDEM-Certified-CommandCAD-210352080-2021-02-04-7pp-raw.pdf
+    same bytes: 02-POLICE-AND-911-RECORDS/police-and-cad/21-5-12-CAD-Incident-Report-210352080.pdf
+
+2ebe56d94fc8339ad6d0dd6bfbd25fb8cac862cac57527517d41765e2fd9dbe6  02-POLICE-AND-911-RECORDS/incident-and-911-corroboration/06-Scene-Photo-2021-02-04-145204-Abdelhalim-Approaching.jpg
+    same bytes: 02-POLICE-AND-911-RECORDS/scene-and-vehicle-photos/20210204_145204_Plaintiff_Scene_Photo_Pre_911_Van_and_Abdelhalim.jpg
+
+a0b2181fb2761862eda0084cca5d6be58e53d6c8e6a93b5aaa721347d4cdc743  02-POLICE-AND-911-RECORDS/incident-and-911-corroboration/07-Scene-Photo-2021-02-04-Contact-Mark-on-Abdelhalim-Van.png
+    same bytes: 02-POLICE-AND-911-RECORDS/scene-and-vehicle-photos/21-02-04_Skid_Scuff_Mark_on_Abdelhalim_Van_Avidemux_Capture.png
+
+c94e9757f3597a1f5223b769760e721fe58d223d51db7a1376edb1c4fa2aa254  02-POLICE-AND-911-RECORDS/scene-and-vehicle-photos/Blazek_Annotated_Mark_on_Abdelhalim_Van.png
+    same bytes: 02-POLICE-AND-911-RECORDS/scene-and-vehicle-photos/Screenshot 2025-01-06 at 12.55.51 PM.png
+
+bd10e26981b94c17b4d248832bbd55bd6a29d9420148e0ce3b929573f4c00939  02-POLICE-AND-911-RECORDS/scene-and-vehicle-photos/Screenshot 2025-01-19 at 5.37.34 AM.png
+    same bytes: 02-POLICE-AND-911-RECORDS/scene-and-vehicle-photos/Thompson_Eyewitness_Capture_2_Around_Corner_Hit_Him.png
+
+The files in 04-FILING-PAPERS/ and 05-PAGE-IMAGES/ have no byte-identical copy elsewhere on the drive.

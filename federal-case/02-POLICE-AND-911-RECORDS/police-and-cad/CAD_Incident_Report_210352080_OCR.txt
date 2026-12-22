@@ -1,0 +1,1097 @@
+--- Page 1 ---
+RECEIPT »« S127 \ No. 987352
+RECEIVED FROM\_A_J_4A i th ls AW
+) \ 10 —
+Fy ‘A \ DOLLARS
+Q FOR RE L\ \
+georrerniS PALO dae iyo
+fexsoe] 1] OR |
+@ CREDIT :
+CARD BY L\ 3-11
+
+--- Page 2 ---
+—— a 7 -
+Z oy
+Yo DOU. a Ci
+P aX ve -
+fi ae ey, B/S) SAN FRANCISco DEPART MEWy (6
+J ss OF EMERGEWes MANAGEMEN? \
+y 25. 08 |
+San Francisco Dept #77 CERTIFIED Copy
+. of °riginay Master file in the }
+Event Date = Office of the Custodian oF
+j Recorg,
+CADx.- Do Nor DUPLICATE
+' Dept. of Emergency
+Call Type: Managemens
+City & County Of San Francisco
+Location:
+Signeg: “a
+° > al
+Date Recordeg. 0812.95 jo
+7 Mth orig Use Only
+¢ Q)
+Ss \\ N ne
+YS eo cof ante
+\) e <I ce? ef we a
+\ “es AWE RU sk! sto
+f S&S get heat oF a pet ras ope
+j AT eg ii
+S <n snort Ree UCN geo?
+Aneel fe) 1 neat an
+ofa) vt Meh oa 43
+/ ES me Wey 8 |
+5 ey: at oo
+Oe gg e? Any
+S20 Tyas * ,v C
+«oC
+\S “a
+Fann
+aX
+i) aX!
+a0 //
+ee “SO |
+¥
+op es ‘ |
+aww? 3
+fe ; )
+rei iy
+oc oO Yo
+x a . Z
+\ ro aco? oo 4 eo
+\ ro Autho" —
+—— D2 —
+
+--- Page 3 ---
+coe ry Department of Emergency Management ae
+is o> OF EMERGENCY MANAGEMENT
+London Breed Mary Ellen Carroll
+Mayor Executive Director
+To: DOLAN LAW FIRM
+ATTN: MARYLEEN RAZO
+1438 MARKET ST.
+SAN FRANCISCO, CA 94102
+From: Custodian of Records Unit
+Date: May 12, 2021
+RE: __ Records Request
+We are in receipt of your records request.
+Portions of your requested document(s) that include personal information have been redacted because
+disclosure would constitute an unwarranted invasion of privacy per California Government Code 6254©
+and San Francisco Administrative code 67.24.d.2 and portions of your requested document(s) that
+include privileged law enforcement database records have been deleted (San Francisco Administrative
+Code 67.24.d.2).
+Additionally, portions of your requested documents that contain personal and/or protected health
+information have been redacted from the documents based on the privacy considerations expressed in
+the Federal Health Insurance Portability and Accountability Act (45 CFR §164), and the California
+Constitution (Article |, Section |), the Public Records Act (California Government Code §6254 © and the
+San Francisco Sunshine Ordinance (SF Administrative Code §67.1(g)).
+If you have any questions, please contact the Custodian of Records at (415) 558-3826 Monday through
+Friday 08:00am to 4:00pm.
+1011 Turk Street, San Francisco, CA 94102
+Custodian of Records ¢ (415) 558-3826 ¢ Fax: (415) 558-3869
+https://index.sfgov.org/#/home
+
+--- Page 4 ---
+. SAN FRANCISCO DEPARTMENT OF EMERGENCY MANAGEMENT
+Custodian of Records
+eee i - nnast tor als Palen aCSkS )
+SAN FRANCISCO DEPARTMENT , es
+OF EMERGENCY MANAGEMENT
+Date ofRequest: 4/30/2021 NOTE: No Same Day Service Available
+Requestor Name: Maryleen Razo
+City/State/Zip: San Francisco, CA hone: 419-421-2800 as (OD
+a me Hats
+. Telephone Audio ($35 - Radio Audio ($35 — mail — —
+Records Requested: L] CAD Printout L] mail request with payment CL) request with payment) a ae
+[ ] Other (specify): n> S co
+CAD Number: Case or Incident Number: 210079556 = 7
+Date of Incident: 02/04/2021 Time of Incident: 1900 or 3:00pm wt
+Incident Location: | Sth street and Tehama Street, San Francisco i ;
+Other identifying information or details (be specific): 911 calls audio.
+You may email the completed form to us at dem.records@sfgov.org. (If you are requesting audio files, please mail
+the request form with exact payment to avoid delay in receipt of the records requested.)
+Our lobby is currently closed to the public in compliance with Mayor London Breed’s ‘shelter in place” order until the
+order is lifted.
+While you my request a CAD by email, we currently cannot distribute records by email.
+(i | would like to inspect records, please mail the records to the address above. | understand | must pay any
+applicable fees before the Department will send the records.
+Fee Schedule for Non-City & County Entities: (City & County Departments DO NOT use this request form)
+Audio = $35.00 per audio request (To avoid a delay in receipt of records, please include payment with request)
+Please pay the exact amount due. We cannot make change or accept partial payments.
+Other Records = no charge if under 100 pgs.; $ 0.10 per pg. if greater than 100 pgs.
+- For Office Use Only
+Date Completed: Completed By: ,
+Comments: ea
+
+--- Page 5 ---
+CommandCAD
+
+EVENT HISTORY DETAIL: Call 210352080
+
+Wednesday, May 12, 2021
+
+SAN FRANCISCO POLICE DEPARTMENT
+
+6:08:50
+
+$P210352080
+
+A 519
+
+INJURY VEH ACCIDENT
+
+TEHAMA ST/STH ST, SF
+
+[02/04/2021]
+
+14:56:08
+
+DT27
+
+A09541
+
+CREATE
+
+Location: TEHAMA ST/5TH ST, SF Type:29D2L
+
+DAREA:B03 Area:2245
+
+TypeDesc:MVA MC/BIKE LocDesc:<400/ 232> Priority:3 Class:F:PA
+
+Agency:SF Map:A1
+
+14:56:08
+
+DT27
+
+A09541
+
+ENTRY
+
+Sector/Stn:01 Map:A1 Comment:RP INA VAN AND HIT AMALE PED ONA
+
+SCOOTER
+
+14:56:08
+
+DT27
+
+A09541
+
+ALl
+
+14:56:08
+
+DT27
+
+A09541
+
+ALIGEO
+
+14:56:08
+
+DT27
+
+A09541
+
+INFO
+
+Phone:
+
+14:56:08
+
+DT27
+
+A09541
+
+INFO
+
+Comment:MALE IS DOWN ON THE GROUND YELLING NO OBVIOUS
+
+INJURIES
+
+14:56:08
+
+DT27
+
+A09541
+
+COPY
+
+Type:29D2L->519 DAREA:B03->3B Area:2245->234A TypeDesc:MVA
+
+MC/BIKE->INJURY VEH ACCIDENT _ Priority:3->A Class:F:PA->F:3PAT
+
+Response:F:3PAT Agency:SF->SP Sector/Stn:01->B2
+
+14:56:08
+
+DT27
+
+A09541
+
+ASSOC
+
+Service:F Event:#210352074 Type:519->29D2L
+
+Agency:SP->SF
+
+14:56:08
+
+DT27
+
+A09541
+
+CHANGE
+
+Name:SUVHI Comment:RP INA WHT CARGO VAN LP 53057C2
+
+14:56:08
+
+SELECT
+
+14:56:08
+
+DT12
+
+A22805
+
+SGGEST
+
+Unit:3B15C Comment:Standard
+
+14:56:08
+
+CADAPB
+
+TIBAPB
+
+PREMIS
+
+Comment:PPR, FPR
+
+14:56:14
+
+DT27
+
+A09541
+
+NOMORE
+
+14:56:31
+
+DT24
+
+A10867
+
+INFO
+
+Name:SUVHI->ANON Phone:
+
+Comment:ANOTHER CALLER.. THIS RP ADV'D SHE SEES A SUBJ ON
+
+THE SIDEWALK BY THE SCOOTER... RP DID NOT SEE THE VAN
+
+INVOLVED.. THIS RP HAS NFI
+
+14:56:31
+
+DT24
+
+A10867
+
+ALI
+
+0
+
+14:56:36
+
+DT12
+
+A22805
+
+DISPER
+
+3B13C Type:29D2L->519 Operator:A23408 A21533
+
+OperNames:FERNANDEZ, DAVID #1118; ORENGO, STEVEN #1931
+
+14:56:36
+
+DT12
+
+A22805
+
+PRIU
+
+3B13C
+
+14:56:38
+
+K292
+
+A23408
+
+PRIOR
+
+PremType:PPR 3B13C
+
+14:56:47
+
+K292
+
+A23408
+
+RI
+
+3B13C
+
+14:56:58
+
+DT12
+
+A22805
+
+BACKER
+
+3B11C Operator:A21521 A24392 OperNames: THOMPSON, MYKAEL S #970;
+
+MARTINEZ,MAURICIO #1602
+
+14:57:03
+
+K261
+
+A21521
+
+RI
+
+3B11C
+
+14:57:22
+
+DT12
+
+A22805
+
+BACKER
+
+3B15C Operator:A23858 A03640 OperNames:DE LEON GARCIA, DANNY
+
+BOSBELY; SIMMONS, MICHAEL #1460
+
+14:57:25
+
+K292
+
+A23408
+
+RI
+
+3B13C
+
+14:57:50
+
+K030
+
+A23858
+
+RI
+
+3B15C
+
+14:58:10
+
+RI
+
+3B13C
+
+K292
+
+A23408
+
+14:58:17
+
+K030
+
+A23858
+
+RI
+
+3B15C
+
+14:58:55
+
+K030
+
+A23858
+
+MISCN
+
+3B15C Comment
+
+CERTIFIED COPY
+
+of original master file in the
+
+Yffice of \ ustodian of Records
+
+14:59:14
+
+K030
+
+A23858
+
+RI
+
+3B15C
+
+14:59:26
+
+K292
+
+A23408
+
+RI
+
+3B13C
+
+DO NOT DUPLICATE
+
+ept. of Emergency Management
+
+14:59:32
+
+K030
+
+A23858
+
+RI
+
+3B15C
+
+f San Francisco
+
+Page 1 of 3
+
+--- [supplemental lines from alternate OCR passes] ---
+CommandCAD EVENT HISTORY DETAIL: Call 210352080 Wednesday, May 12, 2021
+SAN FRANCISCO POLICE DEPARTMENT 6:08:50
+$P210352080 A 519 INJURY VEH ACCIDENT TEHAMA ST/5TH ST, SF
+14:56:08 DT27 A09541 CREATE Location: TEHAMA ST/5TH ST, SF Type:29D2L DAREA:B03 Area:2245
+14:56:08 DT27 A09541 ENTRY Sector/Stn:01 Map:A1 Comment:RP INA VAN AND HIT AMALE PED ONA
+14:56:08 DT27 A09541 ALI
+14:56:08 DT27 A09541 ALIGEO
+14:56:08 DT27 A09541 INFO Phone:
+14:56:08 D127 A09541 INFO Comment:MALE IS DOWN ON THE GROUND YELLING NO OBVIOUS
+14:56:08 DT27 A09541 COPY Type:29D2L->519 DAREA:B03->3B Area:2245->234A TypeDesc:MVA
+14:56:08 DT27 A09541 ASSOC Service:F Event:4#210352074 Type:519->29D2L Agency:SP->SF
+14:56:08 DT27 A09541 CHANGE Name:SUVHI Comment:RP IN A WHT CARGO VAN LP 53057C2
+14:56:08 SELEGH:
+14:56:08 DT12 A22805 SGGEST Unit:3B15C Comment:Standard
+14:56:08 CADAPB TIBAPB PREMIS Comment:PPR, FPR
+14:56:14 DT27 A09541 NOMORE
+14:56:31 DT24 A10867 INFO Name:SUVHI->ANON Phone:
+THE SIDEWALK BY THE SCOOTER.. RP DID NOT SEE THE VAN
+14:56:31 DT24 A10867 ALI
+OperNames: FERNANDEZ, DAVID #1118; ORENGO, STEVEN #1931
+14:56:36 DT12 A22805 DISPER
+14:56:36 DT12 A22805 PRIU 3B13C
+14:56:38 K292 A23408 PRIOR PremType:PPR 3B13C
+14:56:47 K292 A23408 RI 3B13C
+14:56:58 DT12 A22805 BACKER 3B11C Operator:A21521 A24392 OperNames: THOMPSON, MYKAEL S #970;
+14:57:03 K261 A21521 RI 3B11C
+14:57:22 DT12 A22805 BACKER 3B15C Operator:A23858 A03640 OperNames:DE LEON GARCIA, DANNY
+BOSBELY: SIMMONS, MICHAEL #1460
+14:57:25 K292 A23408 RI 3B13C
+14:57:50 K030 A23858 RI 3B15C
+14:58:10 K292 A23408 RI 3B13C
+14:58:17 KO30 A23858 RI 3B15C
+14:58:55 KO030 A23858 MISCN 3B15C Comment
+MCp Tt | ai > 1 ey
+CERTIFIED COry
+f Origina! taster Te ii ule
+ANN RAED
+145914 KO30 A23858_ Ri NOT DUPLICATE
+14:59:26 K292 A23408 RI 3B13C ept. of Emergency Management
+14:59:32 KO30 A23858 _ RI 3B15C ‘ity & County of San Francisco
+. ETC . O} ALES Gian Of KReCOraS
+SP210352080 A 519
+14:56:08 DT27 A09541
+14:56:08 DTA? A22805
+14:56:08 CADAPB TIBAPB
+14:56:14 DT27 A09541
+14:56:31 DT24 A10867
+14:56:36 DT12 A22805
+14:56:38 K292 A23408
+14:56:47 K292 A23408
+14:56:58 DT 12 A22805
+14°57 03 K261 A21521
+14:57:22 DT12 A22805
+14:57:25 K292 A23408
+TARO K030 A23858
+14:58:10 K292 A23408
+14:58:17 KO30 A23858
+14:58:55 K030 A23858
+14:59:14 K030 A23858
+14:59:26 K292 A23408
+14:59:32 K030 A23858
+Wednesday, May 712, 2021
+Location: TEHAMA ST/5TH ST, SF Type:29D2L DAREA:BO03 Area:2245
+Sector/Stn:01 Map:A1 Comment:RP INA VAN AND HIT A MALE PED ONA
+Service:F Event:#210352074 Type:519->29D2L Agency:SP->SF
+Name:SUVHI Comment:RP IN A WHT CARGO VAN LP 53057C2
+Comment:ANOTHER CALLER... THIS RP ADV'D SHE SEES A SUBJ ON
+OperNames: FERNANDEZ, DAVID #1118: ORENGO, STEVEN #1931
+ORR TTI +7) f\py
+LDN if it DRA RAS } gah
+Han of Records
+NUE SONA Ch) sapniieccuneieneceanemaaamnetinne
+ee ue \. ; m4 T>t SX ASE TL
+DO NOT PUPLICATE
+3B13C eee ic
+tee ‘ity & C
+rrancisco
+SP210352080
+Unit:3B15C Comment: Standard
+A0Q9541
+D124
++e)
+once
+\TE
+yement
+ort
+ly &
+DAREA:BO03 Area:2245
+Sector/Stn:01 Map:A1 Comment:RP IN A VAN AND HIT A MALE PED ONA
+CERTIFIE!
+re)
+sence
+Seemed
+nen
+Y &
+DAREA: B03 Area:2245
+DAREA:BO3->3B Area:2245->234A TypeDesc:MVA
+Response:F:3PAT Agency: SF->SP Sector/Stn:01->B2
+OperNames:FERNANDEZ, DAVID #1118; ORENGO,STEVEN #1931
+3B73C
+CERI TEE:
+Car Y
+The
+mene
+COTES
+Snr nt
+Vici
+Wok
+
+--- Page 6 ---
+CommandCAD
+
+EVENT HISTORY DETAIL: Call 210352080
+
+Wednesday, May 12, 2021
+
+SAN FRANCISCO POLICE DEPARTMENT
+
+6:08:50
+
+14:59:46
+
+K292
+
+A23408
+
+MISCN
+
+3B13C Comment
+
+15:00:02
+
+DT16
+
+A24190
+
+ONSCN
+
+3B13C Comment:E01 97
+
+15:00:55
+
+K261
+
+A21521
+
+ONSCN
+
+3B11C
+
+15:01:36
+
+DT16
+
+A24190
+
+OK
+
+3B15C Comment:MEDICS CHECKING OUT SUBJ, MAKING 909
+
+15:02:45
+
+K292
+
+A23408
+
+Ri
+
+3B13C
+
+15:03:42
+
+K292
+
+A23408
+
+ONSCN
+
+3B13C
+
+15:03:54
+
+DT16
+
+A24190
+
+MISCN
+
+3B15C Comment:M61 97
+
+15:05:41
+
+DT16
+
+A24190
+
+MISCN
+
+3B15C
+
+Plate:53057T2 Comment:FORD TRANSIT 250
+
+15:06:06
+
+DT16
+
+A24190
+
+MISCN
+
+3B15C Comment:M61 97
+
+15:09:30
+
+DT16
+
+A24190
+
+CASE
+
+Case#:PD210079556 3B13C
+
+LocDesc:<400/ 232>->at TEHAMA
+
+ST/5TH ST, SF
+
+K030
+
+RI
+
+3B15C
+
+15:17:33
+
+A23858
+
+15:29:24
+
+K030
+
+A23858
+
+MISCN
+
+3B15C Comment
+
+15:30:40
+
+DT12
+
+A21662
+
+PRMPT
+
+3B15C Comment:Preempted and dispatched to call #210352207
+
+1des3als
+
+K292
+
+A23408
+
+RI
+
+3B13C
+
+15:46:17
+
+K292
+
+A23408
+
+RI
+
+3B13C
+
+15:46:55
+
+K292
+
+A23408
+
+CLEAR
+
+3B13C
+
+Dispo:REP
+
+15:49:03
+
+DT16
+
+A24190
+
+CLEAR
+
+3B11C
+
+15:49:03
+
+DT16
+
+A24190
+
+CLEAR
+
+15:49:03
+
+DT16
+
+A24190
+
+CLOSE
+
+CALL RECAP:
+
+INITIATE:
+
+14:56:08 02/04/2021
+
+CALL NUMBER:
+
+#2080
+
+ENTRY:
+
+14:56:08 02/04/2021
+
+CURRENT STATUS
+
+CLOSE
+
+DISPATCH:
+
+14:56:36 02/04/2021
+
+PRIMARY UNIT:
+
+3B13C
+
+ON SCENE:
+
+15:00:02 02/04/2021
+
+JURISDICTION:
+
+SP
+
+CLOSE:
+
+15:49:03 02/04/2021
+
+DISPOSITION:
+
+REP
+
+ADDRESS
+
+TEHAMA ST/5TH ST, SF
+
+DAREA
+
+3B
+
+REPORT NUMBER
+
+PD210079556
+
+SECTOR
+
+B2
+
+TYPE:
+
+29D2L --> 519 INJURY VEH ACCIDENT
+
+RA
+
+234A
+
+PRIORITY:
+
+A
+
+FIRE
+
+PRIOR HISTORY:
+
+Yes
+
+cP
+
+ANON
+
+ADDRESS
+
+PHONE
+
+CAD TIMESTAMP:
+
+CADT 0204211549
+
+CERTIFIED COPY
+
+Of original master file in the
+
+Office of Custodian of Records
+
+DO NOT DUPLICATE
+
+Management
+
+an Francisco
+
+Page 2 of 3
+
+--- [supplemental lines from alternate OCR passes] ---
+D116
+DT 16
+‘totes roy tS)
+CURRENT STATUS:
+DAREA:
+REPORT NUMBER:
+SECTOR:
+RA:
+FIRE:
+CP:
+PHONE:
+eda ear
+SRILTFIED
+riginal master nile
+ey PROG Pane.
+a a pn pen iis
+() NOT
+UPLICA]T
+‘CommandCAD
+LocDesc:<400/ 232>-> at TEHAMA
+KO030
+DT 12
+15:33:13
+PES iit trasten fie
+TF ate I re
+ener oe. ee
+Cy NOY]
+Porgy}
+CommandCAD EVENT HISTORY DETAIL: Call 210352080 Wednesday, May 12, 2021
+SAN FRANCISCO POLICE DEPARTMENT 6:08:50
+14:59:46 K292 A23408  =MISCN — =
+15:00:02 DT16  A24190 §ONSCN 3B13C Comment:E01 97
+15:00:55 K261 21521 ONSCN 3B11C
+15:01:36 DT16  A24190 OK 3B15C Comment:MEDICS CHECKING OUT SUBJ, MAKING 909
+15:02:45  K292 A23408 RI 3B13C
+15:03:42 K292 A23408 = ONSCN 3B13C
+15:03:54 DT16  A24190 MISCN 3B15C Comment:M61 97
+15:05:41 DT16  A24190  MISCN 3B15C Plate:53057T2 Comment:FORD TRANSIT 250
+15:06:06 DT16 A24190  MISCN 3B15C Comment:M61 97
+15:09:30 DT16  A24190 CASE Case#:PD210079556 3B13C LocDesc:<400/ 232>->at TEHAMA
+ST/S5TH ST, SF
+15:17:33 K030 A23868 RI 3B15C
+15:29:24 O30  A23858  =MISCN —
+15:30:40 DT12 A21662 PRMPT 3B15C Comment:Preempted and dispatched to call #210352207
+15:33:13 K292 A23408 RI 3B13C
+15:46:17 K292 A23408 RI 3B13C
+15:46:55 K292  A23408 CLEAR 3B13C —_—Dispo:REP
+15:49:03 DT16  A24190 CLEAR 3B11C
+15:49:03 DT16  A24190 CLEAR
+15:49:03 DT16  A24190 CLOSE
+INITIATE: 14:56:08 02/04/2021 CALL NUMBER: #2080
+ENTRY: 14:56:08 02/04/2021 CURRENT STATUS: CLOSE
+DISPATCH: 14:56:36 02/04/2021 PRIMARY UNIT: 3B13C
+ONSCENE: 15:00:02 02/04/2021 JURISDICTION: SP
+CLOSE: 15:49:03 02/04/2021 DISPOSITION: REP
+ADDRESS: TEHAMAST/5TH ST, SF
+DAREA: 3B REPORT NUMBER: =PD210079556
+SECTOR: B2 TYPE: 29D2L --> 519 INJURY VEH ACCIDENT
+RA: 234A PRIORITY: A
+FIRE: PRIOR HISTORY: Yes
+cP: ANON
+ADDRESS:
+PHONE: ages CAD TIMESTAMP: CADT 0204211549
+CERTIFIED COPpy
+_Of original master file in the
+___ DO NOT DUPLICATE
+Vept. of Emergency Management
+ity & County of San Francisco
+16:00:55
+16:03:54
+EARLEETE ft
+ite Fly
+15eSSal3
+BRTITFIED
+ii 17)
+
+--- Page 7 ---
+CommandCAD
+
+OPERATOR ASSIGNMENTS:
+
+EVENT HISTORY DETAIL: Call 210352080
+
+SAN FRANCISCO POLICE DEPARTMENT
+
+DT27
+DT12
+CADAPB
+DT24
+K292
+K261
+KO030
+DT16
+DT12
+
+Page 3 of 3
+
+A09541
+A22805
+TIBAPB
+A10867
+A23408
+A21521
+A23858
+A24190
+A21662
+
+CER TIFT RL) &
+
+Ory
+
+Wednesday, May 12, 2024
+
+i
+
+foonyinal master file on the
+
+Vlangvell..
+
+' - 4
+A vat
+
+ihe!
+
+ety
+
+1
+abe
+
+ve - . ‘
+a * sy py . rey eb ry oy
+Cerro ayy ( UStOM bE Tb os
+
+Ne re + wey AN
+
+nn MAS enine
+
+EAS
+
+Fema
+
+f
+
+ie) .
+PROCES
+nen
+
+me ypey yal
+PORCUS!
+
+6:08:50
+
+--- [supplemental lines from alternate OCR passes] ---
+CommandCAD EVENT HISTORY DETAIL: Call 210352080 Wednesday, May 12, 2021
+SAN FRANCISCO POLICE DEPARTMENT 6:08:50
+OPERATOR ASSIGNMENTS: DT27 A09541
+DT12 A22805
+CADAPB TIBAPB
+DT24 A10867
+K292 A23408
+K261 A21521
+KO030 A23858
+DT16 A24190
+DT12 A21662
+7 nb id Oh On On ar D/
+CER TIP RIO CORY
+foonyimal master: file on the
+ditto ary US hOwWdb an af OCLs
+wate ance eat wo ma ena
+et oad bonergenes Slanagell..
+Pape gf Nar b popes:
+Wednesday, May 12, 2021
+K030
+CERTIFIED COPY
+of original master file in the
+dtfice of
+“ustodian of Record
+DO NOT DUPLICATE
+Dept. of Emergency Managemc
+city &
+County of San Francisc
+Office of Custodian of Records
+City & County of San Francisc
+f Original master file in the
+AA Nn.
+Menten
+Tt ReCOr(
+4 Se>te ee,
+OGATE:®
+mt Af Rmeracanry fh
+C O1 OMervency Vi
+of San
+anagem
+> ae
+CE RTIPT RD
+berinal master die on the
+nae
+Mannie
+feats t
+a eereel
+ficnergenes Vidnagen.
+ats
+i -
